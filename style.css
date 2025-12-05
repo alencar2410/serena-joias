@@ -1,0 +1,62 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+
+
+}
+:root{
+    --marrom: #674B3C;
+    --brancoperola :#CCC2B8;
+    --beje: #D1BAA6;    
+    --preto: #000000;
+    --fundosite: #000000;
+    --hover: #ffde00;
+}
+body{
+    background-color: var(--fundosite);
+}
+
+header{
+    width: 100%;
+}
+header>div.container-flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 165px;
+
+}
+.container-flex{
+    width: 85%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+#logo{
+    width: 300px;
+}
+ .links{
+    
+    display: flex;
+    align-items: center;
+    gap: 20px;
+ }
+
+ .links a{
+
+    font-size: 25px;
+    color: var(--brancoperola);
+    text-decoration: none;
+ }
+ .links a:hover{
+    color: var(--hover);
+    border-bottom: 1px solid var(--hover);
+ }
+
+ #icone-barras,
+ #icone-x,
+ #menu_botao{
+    display: none;
+
+ }
