@@ -12,6 +12,8 @@
 </head>
 
 <body>
+    <main>
+        <div id="sombra"></div>
     <header>
       
 
@@ -21,15 +23,29 @@
 
             <nav id="menu" class="links">
                 <a href="#novidades">Novidades</a>
-                <a href="#app">app</a>
+                <a href="#app">App</a>
                 <a href="#promocao">Promoção</a>
             </nav>
-<div class="barra-de-pesquisa">
-<input type="text" placeholder="Buscar...">
-<button type="submit">🔍</button>
+<div class="search-container">
+  <input type="text" id="searchInput" placeholder="Buscar produtos..." class="search-input">
+  <button id="searchBtn" class="search-btn">🔍</button>
+</div>
 
 
-            <button id="menu_botao" type="button">
+            <!-- <button id="menu_botao" type="button">
+                <svg id="icone-barras" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                    <path
+                        d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z" />
+                </svg>
+
+                <svg id="icone-x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                    <path
+                        d="M504.6 148.5C515.9 134.9 514.1 114.7 500.5 103.4C486.9 92.1 466.7 93.9 455.4 107.5L320 270L184.6 107.5C173.3 93.9 153.1 92.1 139.5 103.4C125.9 114.7 124.1 134.9 135.4 148.5L278.3 320L135.4 491.5C124.1 505.1 125.9 525.3 139.5 536.6C153.1 547.9 173.3 546.1 184.6 532.5L320 370L455.4 532.5C466.7 546.1 486.9 547.9 500.5 536.6C514.1 525.3 515.9 505.1 504.6 491.5L361.7 320L504.6 148.5z" />
+                </svg>
+            </button> -->
+     
+  <!-- Menu de Hamburguer-->
+            <button id="menu_botao" onclick="abreFechaMenu()">
                 <svg id="icone-barras" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
                     <path
                         d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z" />
@@ -40,8 +56,9 @@
                         d="M504.6 148.5C515.9 134.9 514.1 114.7 500.5 103.4C486.9 92.1 466.7 93.9 455.4 107.5L320 270L184.6 107.5C173.3 93.9 153.1 92.1 139.5 103.4C125.9 114.7 124.1 134.9 135.4 148.5L278.3 320L135.4 491.5C124.1 505.1 125.9 525.3 139.5 536.6C153.1 547.9 173.3 546.1 184.6 532.5L320 370L455.4 532.5C466.7 546.1 486.9 547.9 500.5 536.6C514.1 525.3 515.9 505.1 504.6 491.5L361.7 320L504.6 148.5z" />
                 </svg>
             </button>
-        </div>
-  
+   </div>
+<main>
+    
     </header>
 <section id="banner">
             <img src="./img/Beige Minimalist Mother's Day Sale Promotional Banner 1.svg" alt="">
@@ -50,29 +67,169 @@
     </div>
 
 
-     <section id="sobre-serena" class="container-flex">
-<img src="./img/banner_altura_1920 1.png" alt="">
+   <section id="sobre">
+    <div class="sobre-container">
+        
+        <div class="sobre-imagem">
+            <img src="./img/banner_altura_1920 1 (1).svg" alt="Sobre a Serena Joias">
+        </div>
 
-        <div id="sobre-texto">
+        <div class="sobre-texto">
+            <h2>Sobre a Serena</h2>
+            <div class="linha-sobre"></div>
 
-            <h2>Sobre nós</h2>
             <p>
-Inspirada pela beleza das formas naturais e pela riqueza simbólica
-de cada material, desenvolveu peças únicas, produzidas com metais
-reaproveitados e pedras naturais adquiridas de pequenos
-produtores. Para ela, cada acessório deve carregar uma história 
-um elo entre passado, identidade e futuro consciente. Agora a
-marca busca construir uma presença visual e digital que traduza
-essa fusão de tradição artesanal, exclusividade e compromisso com
-a sustentabilidade.
+                A Serena Joias nasceu com o propósito de entregar beleza,
+                elegância e autenticidade. Cada peça é pensada com carinho,
+                buscando sempre unir estilo e qualidade para destacar a
+                beleza de cada pessoa.
             </p>
 
-      
+            <a href="#" class="botao-sobre">Saiba mais</a>
         </div>
-     </section>
+
+    </div>
+</section>
 
 
-    <main>
+
+
+<section id="categorias">
+    <div class="cat-container">
+
+        <h2>Compre por Categoria</h2>
+        <div class="linha-cat"></div>
+
+        <div class="categorias-grid">
+
+            <div class="cat-item">
+                <img src="./img/Gemini_Generated_Image_au64foau64foau64 2.svg" alt="Colares">
+                <p>Colares</p>
+            </div>
+
+            <div class="cat-item">
+                <img src="./img/Gemini_Generated_Image_y9kip4y9kip4y9ki 2.png" alt="Pulseiras">
+                <p>Pulseiras</p>
+            </div>
+
+            <div class="cat-item">
+                <img src="./img/Gemini_Generated_Image_ehv5n6ehv5n6ehv5 1.svg" alt="Anéis">
+                <p>Anéis</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+<section class="diferenciais">
+    <div class="grid-diferenciais">
+
+        <div class="card-dif">
+            <img src="./img/gem (2) 1.svg" alt="">
+            <h3>Materiais Premium</h3>
+            <p>Joias com acabamento refinado, selecionadas para máxima durabilidade e brilho.</p>
+        </div>
+
+        <div class="card-dif">
+            <img src="./img/brightness-alt-high 1.svg" alt="">
+            <h3>Frete Rápido</h3>
+            <p>Envios ágeis e seguros para todo o Brasil com rastreio atualizado.</p>
+        </div>
+
+        <div class="card-dif">
+            <img src="./img/emoji-smile 1.svg" alt="">
+            <h3>Garantia</h3>
+            <p>Garantia completa e suporte dedicado para qualquer necessidade.</p>
+        </div>
+
+        <div class="card-dif">
+            <img src="./img/hand-thumbs-up 1.svg" alt="">
+            <h3>Pagamento Fácil</h3>
+            <p>Pix, cartão, boleto e diversas opções seguras para facilitar sua compra.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="carrossel">
+    <h2 class="titulo-carrossel">DESTAQUES</h2>
+
+    <div class="carrossel-wrapper">
+
+        <button class="seta esquerda" onclick="mudarSlide(-1)">❮</button>
+
+        <div class="carrossel-container">
+            <div class="item"><img src="./img/Gemini_Generated_Image_4utqf44utqf44utq 1.png" alt=""></div>
+            <div class="item"><img src="./img/Gemini_Generated_Image_4fesz44fesz44fes 1.png" alt=""></div>
+            <div class="item"><img src="./img/Gemini_Generated_Image_fk7g6rfk7g6rfk7g 1.svg" alt=""></div>
+        </div>
+
+        <button class="seta direita" onclick="mudarSlide(1)">❯</button>
+    </div>
+</section>
+
+<section class="depoimentos">
+    <h2 class="titulo-depo">O QUE NOSSOS CLIENTES DIZEM</h2>
+
+    <div class="depo-grid">
+
+        <div class="depo">
+            <p>“Peças maravilhosas! Qualidade impecável e entrega super rápida.”</p>
+            <h3>— Ana Paula</h3>
+        </div>
+
+        <div class="depo">
+            <p>“A Serena Joias superou minhas expectativas. Atendimento perfeito!”</p>
+            <h3>— Juliana Silva</h3>
+        </div>
+
+        <div class="depo">
+            <p>“Comprei um colar e simplesmente amei. Brilho surreal!”</p>
+            <h3>— Fernanda Rocha</h3>
+        </div>
+
+    </div>
+</section>
+
+
+
+<section class="mapa-contato">
+    <div class="mapa-container">
+        <iframe 
+            src="https://maps.app.goo.gl/MnGjGCFViqy7ZHWh9"
+            width="100%" 
+            height="350" 
+            style="border:0;" 
+            allowfullscreen 
+            loading="lazy">
+        </iframe>
+    </div>
+
+    <div class="contato-info">
+        <h2>CONTATO</h2>
+        <p>📍 Endereço: Rua Niteroi, 180– São Caetano</p>
+        <p>📞 WhatsApp: (11) 99999-9999</p>
+        <p>📧 E-mail: contato@serenajoias.com</p>
+    </div>
+</section>
+
+    <footer class="footer">
+    <h2 class="footer-logo">SERENA JOIAS</h2>
+
+    <p class="footer-text">Siga nossas redes sociais</p>
+
+    <div class="footer-social">
+        <a href="#"><img src="whats.png" alt=""></a>
+        <a href="#"><img src="insta.png" alt=""></a>
+        <a href="#"><img src="tiktok.png" alt=""></a>
+    </div>
+
+    <p class="copy">© 2025 Serena Joias – Todos os direitos reservados</p>
+</footer>
+
 
     </main>
 </body>
